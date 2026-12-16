@@ -60,7 +60,7 @@ enum TicketStraightener {
         rectRequest.minimumSize = 0.3
         rectRequest.minimumAspectRatio = 0.3
         rectRequest.maximumObservations = 1
-        rectRequest.quadratureToleranceDegrees = 30
+        rectRequest.quadratureTolerance = 30.0
         if (try? handler.perform([rectRequest])) != nil {
             return rectRequest.results?.first
         }
